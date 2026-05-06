@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ويجز استور 🔥</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Arial, sans-serif;
+            background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+            color: #fff;
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        /* Header */
+        .header {
+            text-align: center;
+            background: rgba(255,255,255,0.1);
+            backdrop-filter: blur(20px);
+            padding: 40px 20px;
+            border-radius: 25px;
+            margin-bottom: 40px;
+            border: 2px solid rgba(255,255,255,0.2);
+        }
+
+        .logo {
+            font-size: clamp(2.5rem, 6vw, 4rem);
+            background: linear-gradient(45deg, #ff6b6b, #feca57, #ff9ff3);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            margin-bottom: 20px;
+            font-weight: bold;
+            text-shadow: 0 0 30px rgba(255,255,255,0.5);
+        }
+
+        .phone {
+            background: linear-gradient(45deg, #00d2d3, #4facfe);
+            color: #fff;
+            padding: 20px 40px;
+            border-radius: 50px;
+            font-size: 1.5rem;
+            font-weight: bold;
+            display: inline-block;
+            margin: 20px 0;
+            box-shadow: 0 15px 35px rgba(0,210,211,0.4);
+            text-decoration: none;
+            transition: all 0.3s ease;
+        }
+
+        .phone:hover {
+            transform: translateY(-5px) scale(1.05);
+            box-shadow: 0 25px 50px rgba(0,210,211,0.6);
+        }
+
+        /* Accounts Section */
+        .accounts-section {
+            margin-bottom: 50px;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 2.5rem;
+            margin-bottom: 40px;
+            background: linear-gradient(45deg, #ff6b6b, #feca57);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .accounts-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 30px;
+            margin-bottom: 40px;
+        }
+
+        .account-card {
+            background: rgba(255,255,255,0.15);
+            backdrop-filter: blur(20px);
+            border-radius: 25px;
+            padding: 30px;
+            border: 2px solid rgba(255,255,255,0.2);
+            transition: all 0.4s ease;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .account-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255,255,255,0.3), transparent);
+            transition: left 0.5s;
+        }
+
+        .account-card:hover::before {
+            left: 100%;
+        }
+
+        .account-card:hover {
+            transform: translateY(-15px) scale(1.02);
+            box-shadow: 0 30px 60px rgba(0,0,0,0.3);
+            border-color: #00d2d3;
+        }
+
+        .account-rank {
+            font-size: 3rem;
+            margin-bottom: 20px;
+            text-align: center;
+        }
+
+        .account-stats {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 15px;
+            margin: 20px 0;
+            font-size: 1.1rem;
+        }
+
+        .stat {
+            background: rgba(255,255,255,0.1);
+            padding: 10px;
+            border-radius: 15px;
+            text-align: center;
+        }
+
+        .account-price {
+            font-size: 2.5rem;
+            font-weight: bold;
+            background: linear-gradient(45deg, #00d2d3, #4facfe);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            text-align: center;
+            margin: 20px 0;
+        }
+
+        /* WhatsApp Button */
+        .whatsapp-btn {
+            background: #25D366;
+            color: white;
+            border: none;
+            padding: 18px 40px;
+            border-radius: 50px;
+            font-size: 1.3rem;
+            font-weight: bold;
+            cursor: pointer;
+            width: 100%;
+            margin-top: 20px;
+            box-shadow: 0 15px 35px rgba(37,211,102,0.4);
+            transition: all 0.3s ease;
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+        }
+
+        .whatsapp-btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 20px 45px rgba(37,211,102,0.6);
+        }
+
+        /* Guarantee Section */
+        .guarantee {
+            background: rgba(255,255,255,0.1);
+            backdrop-filter: blur(20px);
+            padding: 40px;
+            border-radius: 25px;
+            text-align: center;
+            margin-top: 50px;
+            border: 2px solid rgba(255,255,255,0.2);
+        }
+
+        .guarantee-icon {
+            font-size: 4rem;
+            margin-bottom: 20px;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .accounts-grid {
+                grid-template-columns: 1fr;
+            }
+            .phone {
+                font-size: 1.2rem;
+                padding: 15px 30px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <div class="header">
+            <div class="logo">🏆 WEGZ STORE</div>
+            <h1>أفضل حسابات بأسعار لا تُقاوم</h1>
+            <p>ضمان الأمان • تسليم فوري • دعم 24/7</p>
+            
+            <a href="https://wa.me/YOUR_PHONE_NUMBER" class="phone" target="_blank">
+                📱 تواصل واتساب: 01019092935
+            </a>
+            
+            <p style="font-size: 1.1rem; opacity: 0.9;">
+                اطلب حسابك المفضل الآن واحصل على خصم 10% 🎁
+            </p>
+        </div>
+
+        <!-- Accounts -->
+        <div class="accounts-section">
+            <h2 class="section-title">🏆 الحسابات المتوفرة</h2>
+            
+            <div class="accounts-grid">
+                <!-- حساب 1 -->
+                <div class="account-card">
+                    <div class="account-rank">🥇 Grandmaster</div>
+                    <div class="account-stats">
+                        <div class="stat">💎 25K دياموند</div>
+                        <div class="stat">👕 150 سكن</div>
+                        <div class="stat">🎖️ 1200 كيل</div>
+                        <div class="stat">⭐ 8 نجوم</div>
+                    </div>
+                    <div class="account-price">1,250 جنيه</div>
+                    <a href="https://wa.me/YOUR_PHONE_NUMBER?text=عايز_الحساب_الاول_Grandmaster" 
+                       class="whatsapp-btn" target="_blank">
+                        💬 اطلب واتساب
+                    </a>
+                </div>
+
+                <!-- حساب 2 -->
+                <div class="account-card">
+                    <div class="account-rank">🥈 Heroic</div>
+                    <div class="account-stats">
+                        <div class="stat">💎 18K دياموند</div>
+                        <div class="stat">👕 95 سكن</div>
+                        <div class="stat">🎖️ 950 كيل</div>
+                        <div class="stat">⭐ 7 نجوم</div>
+                    </div>
+                    <div class="account-price">850 جنيه</div>
+                    <a href="https://wa.me/YOUR_PHONE_NUMBER?text=عايز_الحساب_التاني_Heroic" 
+                       class="whatsapp-btn" target="_blank">
+                        💬 اطلب واتساب
+                    </a>
+                </div>
+
+                <!-- حساب 3 -->
+                <div class="account-card">
+                    <div class="account-rank">🥉 Master</div>
+                    <div class="account-stats">
+                        <div class="stat">💎 12K دياموند</div>
+                        <div class="stat">👕 65 سكن</div>
+                        <div class="stat">🎖️ 700 كيل</div>
+                        <div class="stat">⭐ 6 نجوم</div>
+                    </div>
+                    <div class="account-price">550 جنيه</div>
+                    <a href="https://wa.me/YOUR_PHONE_NUMBER?text=عايز_الحساب_التالت_Master" 
+                       class="whatsapp-btn" target="_blank">
+                        💬 اطلب واتساب
+                    </a>
+                </div>
+
+                <!-- حساب 4 -->
+                <div class="account-card">
+                    <div class="account-rank">💎 VIP Diamond</div>
+                    <div class="account-stats">
+                        <div class="stat">💎 35K دياموند</div>
+                        <div class="stat">👕 200 سكن</div>
+                        <div class="stat">🎖️ 1500 كيل</div>
+                        <div class="stat">⭐ 9 نجوم</div>
+                    </div>
+                    <div class="account-price">2,200 جنيه</div>
+                    <a href="https://wa.me/YOUR_PHONE_NUMBER?text=عايز_الحساب_VIP_Diamond" 
+                       class="whatsapp-btn" target="_blank">
+                        💬 اطلب واتساب
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Guarantee -->
+        <div class="guarantee">
+            <div class="guarantee-icon">🛡️</div>
+            <h3>ضماناتنا لك</h3>
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 20px; margin-top: 30px;">
+                <div>✅ تسليم فوري خلال 5 دقائق</div>
+                <div>✅ ضمان عدم استعادة الحساب</div>
+                <div>✅ تغيير كلمة السر فوراً</div>
+                <div>✅ دعم فني 24/7</div>
+                <div>✅ خصم للعملاء الدائمين</div>
+                <div>✅ إرجاع المبلغ في حالة المشكلة</div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // تأثير الكتابة للرقم
+        const phoneLinks = document.querySelectorAll('.phone, .whatsapp-btn');
+        phoneLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                // استبدل YOUR_PHONE_NUMBER برقمك الحقيقي
+                const realNumber = '201234567890'; // ضع رقمك هنا
+                link.href = link.href.replace('YOUR_PHONE_NUMBER', realNumber);
+            });
+        });
+
+        // إشعار ترحيبي
+        window.addEventListener('load', () => {
+            setTimeout(() => {
+                alert('🎉 مرحباً بك في متجر حسابات Free Fire!\n📱 اضغط أي زر أخضر للتواصل مباشرة على واتساب');
+            }, 1000);
+        });
+    </script>
+</body>
+</html>
